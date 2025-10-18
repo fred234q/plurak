@@ -25,18 +25,30 @@ class Recipe(models.Model):
     id = models.IntegerField(max_length=3, primary_key=True)
     name = models.CharField(max_length=50)
 
+    def __str__(self):
+        return id
+
 class Tub(models.Model):
     id = models.IntegerField(max_length=7, primary_key=True)
     size = models.IntegerField(max_length=4)
     name = models.CharField(max_length=50)
     box_size = models.IntegerField(max_length=4)
 
+    def __str__(self):
+        return id
+
 class Lid(models.Model):
     id = models.IntegerField(max_length=7, primary_key=True)
     name = models.CharField(max_length=50)
     box_size = models.IntegerField(max_length=4) # Edit default to Superfos?
 
+    def __str__(self):
+        return id
+
 class Foil(models.Model):
     id = models.IntegerField(max_length=7, primary_key=True)
     name = models.CharField(max_length=50)
     box_size = models.IntegerField(max_length=4) # Set default?
+
+    def __str__(self):
+        return id
