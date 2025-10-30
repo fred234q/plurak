@@ -3,12 +3,34 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
-        <title>{% block title %}Plurak{% endblock %}</title>
+        <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>{% block title %}Plurak{% endblock %}</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
         <link href="{% static 'planner/styles.css' %}" rel="stylesheet">
         {% block script %}
         {% endblock %}
     </head>
+    <header>
+        <nav class="navbar">
+            <div class="navbar-brand">
+                <a href="{% url 'index' %}" class="navbar-item is-size-4">
+                    <b>Plurak</b>
+                </a>
+            </div>
+            <div class="navbar-menu">
+                <a href="{% url 'index' %}" class="navbar-item">
+                    Maskiner
+                </a>
+                <a href="{% url 'materials' %}" class="navbar-item">
+                    Materialer
+                </a>
+                <a class="navbar-item">
+                    Tilføj materiale
+                </a>
+            </div>
+        </nav>
+    </header>
     <body>
         <div class="body">
             {% block body %}

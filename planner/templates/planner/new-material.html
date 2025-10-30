@@ -1,0 +1,45 @@
+{% extends "planner/layout.html" %}
+
+{% block body %}
+    <div class="section">
+        <div>
+            <div class="field is-horizontal has-addons">
+                <label class="field-label is-medium"><strong>Materialenr.</strong></label>
+                <div class="field-body">
+                    <div class="control">
+                        <input class="input is-medium" type="text" placeholder="593918">
+                    </div>
+                    <div class="control">
+                        <button class="button is-info is-medium">
+                            Vælg
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="field is-horizontal">
+                <label class="field-label">Navn</label>
+                <div class="field-body">
+                    <div class="control">
+                        <input class="input" type="text" placeholder="Bio Spread Uns_DK-ØKO-100">
+                    </div>
+                </div>
+            </div>
+            <div class="field is-horizontal">
+                <label class="field-label">Bæger</label>
+                <div class="field-body">
+                    <div class="control">
+                        <input class="input" type="text" placeholder="8050534">
+                    </div>
+                </div>
+            </div>
+            <div class="field is-horizontal">
+                <label class="field-label">Låg</label>
+                <div class="field-body">
+                    <div class="control">
+                        <input class="input" type="text" placeholder="8050535">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+{% endblock %}

@@ -1,0 +1,26 @@
+{% extends "planner/layout.html" %}
+
+{% block body %}
+    <div class="section">
+        <table class="table is-striped is-hoverable">
+            <thead>
+                <tr>
+                    <th>Materiale</th>
+                    <th>Navn</th>
+                    <th>Recept</th>
+                    <th>Bæger</th>
+                    <th>Låg</th>
+                    <th>Oblat</th>
+                    <th>Størrelse</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for material in materials %}
+                    <tr>
+                        {{ material.id }}
+                    </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+{% endblock %}
